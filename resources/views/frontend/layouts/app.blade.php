@@ -178,9 +178,9 @@
         }
 
         .site-nav .nav-link {
-            font-weight: 600;
+            font-weight: 900;
             letter-spacing: 0.02em;
-            font-size: 0.8rem;
+            font-size: 1.125rem;
             color: #334155 !important;
             padding: 0.65rem 0.9rem !important;
             border-radius: 999px;

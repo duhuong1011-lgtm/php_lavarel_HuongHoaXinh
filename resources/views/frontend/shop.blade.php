@@ -34,13 +34,14 @@
                         <div class="filter-group mb-4">
                             <h6 class="filter-title">Danh mục</h6>
                             <div class="filter-radio-list">
-                                <label class="filter-radio">
-                                    <input type="radio" name="category" value="" {{ ! request('category') ? 'checked' : '' }} onchange="document.getElementById('shopFilterForm').submit()">
+                                <label class="filter-radio" for="category-all">
+                                    <input id="category-all" type="radio" name="category" value="" {{ ! request('category') ? 'checked' : '' }} onchange="document.getElementById('shopFilterForm').submit()">
                                     <span>Tất cả</span>
                                 </label>
                                 @foreach($categories as $category)
-                                    <label class="filter-radio">
-                                        <input type="radio" name="category" value="{{ $category->slug }}" {{ request('category') === $category->slug ? 'checked' : '' }} onchange="document.getElementById('shopFilterForm').submit()">
+                                    @php $categoryId = 'category-' . $category->id; @endphp
+                                    <label class="filter-radio" for="{{ $categoryId }}">
+                                        <input id="{{ $categoryId }}" type="radio" name="category" value="{{ $category->slug }}" {{ request('category') === $category->slug ? 'checked' : '' }} onchange="document.getElementById('shopFilterForm').submit()">
                                         <span>{{ $category->name }} <small class="text-muted">({{ $category->products_count }})</small></span>
                                     </label>
                                 @endforeach

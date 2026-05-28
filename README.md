@@ -1,3 +1,65 @@
+# HuongHoaXinh
+
+Dự án Laravel cửa hàng hoa (HuongHoaXinh).
+
+## Mô tả
+Ứng dụng cửa hàng hoa viết bằng Laravel. Đây là bản sao lưu lên GitHub cá nhân.
+
+## Yêu cầu
+- PHP 8.x
+- Composer
+- Node.js & npm
+- MySQL
+
+## Cài đặt nhanh (Windows)
+1. Clone repo hoặc tải mã về.
+2. Cài đặt dependency PHP:
+
+```powershell
+composer install
+```
+
+3. Cài đặt dependency JS:
+
+```powershell
+npm install
+npm run build
+```
+
+4. Tạo file môi trường và thiết lập:
+
+```powershell
+copy .env.example .env
+php artisan key:generate
+```
+
+5. Thiết lập database trong `.env`, sau đó chạy migrate và seed (nếu cần):
+
+```powershell
+php artisan migrate --seed
+```
+
+6. Chạy server:
+
+```powershell
+php artisan serve
+```
+
+## Ghi chú về Git remote
+- Repo gốc vẫn giữ remote `origin`.
+- Repo cá nhân được thêm dưới tên `mygithub`.
+
+Để push lên GitHub cá nhân (chỉ làm một lần):
+
+```powershell
+git remote add mygithub https://github.com/duhuong1011-lgtm/php_lavarel_HuongHoaXinh.git
+git push -u mygithub main
+```
+
+Sau này nếu muốn push tiếp, dùng `git push mygithub <branch>`.
+
+---
+Nếu bạn muốn, tôi có thể chạy các lệnh git để thêm remote và push lên cho bạn.
 # 🌸 Hương Hoa Xinh - Website Bán Hoa Tươi
 
 ![Laravel](https://img.shields.io/badge/Laravel-12.x-red?style=flat&logo=laravel)
